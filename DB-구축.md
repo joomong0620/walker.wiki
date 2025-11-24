@@ -20,7 +20,7 @@ PostgreSQL 기반 데이터베이스를 설계하고 구축하였다. <br>
 
 ## ⌨️ code
 <details>
-<summary>freeBoard.Controller</summary>
+<summary>models.py</summary>
 
 ```
 class User(Base):
