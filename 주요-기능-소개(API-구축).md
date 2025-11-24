@@ -16,7 +16,7 @@
 
 모든 API는 Swagger 자동 문서화(/docs)로 제공된다.
 
-----
+---
 
 
 ## ⌨️ code
@@ -99,6 +99,9 @@ async def delete_user(user_id: str, db: AsyncSession = Depends(get_db)):
 <summary>Link</summary>
 
 [API 명세서 노션 링크](https://www.notion.so/API-26dfaf4155708017aa17d894b215d399?source=copy_link)
+
+
+<img width="1372" height="814" alt="image" src="https://github.com/user-attachments/assets/b2ad0508-7937-426d-afd1-84403f831701" />
 
 
 </details>
