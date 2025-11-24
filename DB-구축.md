@@ -8,14 +8,14 @@ PostgreSQL 기반 데이터베이스를 설계하고 구축하였다. <br>
 
 
 ## 📄 ERD 구성
-Users : 사용자(고령자) 정보<br>
-Guardians : 보호자 정보<br>
-Walker : 보행기 장치 정보<br>
-Obstacle / Pothole / Lane : YOLO 감지 데이터<br>
-HeartRate : 심박 센서 데이터<br>
-Accelerometer : 가속도 센서 데이터(낙상/경사 판단)<br>
-GPS : 실시간 위치 데이터<br>
-ActivityTime : 활동 시간 누적 데이터<br>
+**Users** : 사용자(고령자) 정보<br>
+**Guardians** : 보호자 정보<br>
+**Walker** : 보행기 장치 정보<br>
+**Obstacle / Pothole / Lane** : YOLO 감지 데이터<br>
+**HeartRate** : 심박 센서 데이터<br>
+**Accelerometer** : 가속도 센서 데이터(낙상/경사 판단)<br>
+**GPS** : 실시간 위치 데이터<br>
+**ActivityTime** : 활동 시간 누적 데이터<br>
 
 
 ## ⌨️ code
