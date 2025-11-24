@@ -46,7 +46,7 @@ class Guardian(Base):
 <details>
 <summary>Image</summary>
 
-<img width="1420" height="972" alt="보행기" src="https://github.com/user-attachments/assets/dd3f1126-9c71-434b-9f23-5674b0933ae3" />
+<img width="1420" height="700" alt="보행기" src="https://github.com/user-attachments/assets/dd3f1126-9c71-434b-9f23-5674b0933ae3" />
 
 
 </details>
