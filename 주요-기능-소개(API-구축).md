@@ -12,7 +12,7 @@
 - Obstacle / Pothole 최신 조회 API<br>
 - AI 감지 업로드 API (이미지 업로드 감지)<br>
 
-모든 API는 **Swagger 자동 문서화(/docs)**로 제공된다.
+모든 API는 Swagger 자동 문서화(/docs)로 제공된다.
 
 ## ⌨️ code
 <details>
